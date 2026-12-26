@@ -5,6 +5,9 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "koleo-mcp"
 version = "0.1.0"
+license = { text = "GPL-3.0-only" }
+readme = "README.md"
+description = "Unofficial MCP server for Polish train timetables, connections and seat availability (Koleo)"
 requires-python = ">=3.12"
 dependencies = [
     "mcp[cli]>=1.0",

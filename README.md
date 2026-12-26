@@ -108,3 +108,9 @@ If auth is missing, `tool_get_realtime_timetable` returns a friendly `auth_requi
 - `ModuleNotFoundError`: run `python3 -m pip install -e .` again.
 - SSL certificate errors on macOS/Python.org builds: install certificates for your Python installation and retry.
 - `auth_required` for realtime tool: add `~/.config/koleo-mcp/config.json` as shown above.
+
+## License
+
+[GPL-3.0](LICENSE). The server builds on [koleo-cli](https://pypi.org/project/koleo-cli/), which is licensed under GPL-3.0.
+
+This is an unofficial project, not affiliated with Koleo.
